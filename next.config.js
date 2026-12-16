@@ -9,6 +9,9 @@ module.exports = {
     // language never redirects them away from the address they opened.
     localeDetection: false,
   },
+  // `next dev` would otherwise write its own AGENTS.md into the repository.
+  agentRules: false,
+  experimental: { agentUpgrade: false },
   images: {
     remotePatterns: [{ protocol: 'https', hostname: 'images.ctfassets.net' }],
   },
