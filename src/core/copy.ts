@@ -12,6 +12,8 @@ const dutch = {
   footerMenu: 'Over de praktijk',
   footerAbout: (psychologist: string, building: string, town: string) =>
     `Vrijgevestigde praktijk voor basis-generalistische GGZ van ${psychologist}, GZ-psycholoog, in ${building} in ${town}.`,
+  ratingQuestion: 'In behandeling geweest?',
+  ratingInvitation: 'Deel uw ervaring anoniem op ZorgkaartNederland',
   contactHeading: 'Contact met de praktijk',
   routeTo: (building: string) => `Route naar ${building}`,
   crisisHeading: 'Buiten kantoortijden en bij crisis',
@@ -80,6 +82,8 @@ const english: Copy = {
   footerMenu: 'About the practice',
   footerAbout: (psychologist, building, town) =>
     `Independent practice for generalist basic mental healthcare (basis-GGZ) run by ${psychologist}, healthcare psychologist, at ${building} in ${town}.`,
+  ratingQuestion: 'Been a client?',
+  ratingInvitation: 'Share your experience anonymously on ZorgkaartNederland (in Dutch)',
   contactHeading: 'Contacting the practice',
   routeTo: (building) => `Directions to ${building}`,
   crisisHeading: 'Out of hours and in a crisis',
