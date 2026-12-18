@@ -5,7 +5,6 @@ import { useCopy } from '../../../core/useLanguage'
 import { useSiteChrome } from '../context/AppContext'
 import Logo from '../header/Logo'
 import PracticeContact from '../PracticeContact'
-import RatingInvitation from './RatingInvitation'
 
 const Footer = ({ showContact = true }: { showContact?: boolean }): JSX.Element => {
   const { footerMenu } = useSiteChrome()
@@ -19,7 +18,6 @@ const Footer = ({ showContact = true }: { showContact?: boolean }): JSX.Element 
           <p className="mt-5 max-w-xs text-ink-soft">
             {copy.footerAbout(practice.psychologist, practice.building, practice.town)}
           </p>
-          <RatingInvitation />
         </div>
         {showContact && (
           <div className="lg:col-span-8">
